@@ -835,6 +835,17 @@ h2 {
   font-size: clamp(1.8rem, 5vw, 3rem);
 }
 
+.gallery-note {
+  max-width: 62ch;
+  margin: 0 0 1.5rem;
+  padding: 0.25rem 0 0.25rem 1rem;
+  border-inline-start: 3px solid var(--accent);
+  color: var(--text);
+  font-family: Georgia, serif;
+  font-size: clamp(1.1rem, 1rem + 0.5vw, 1.4rem);
+  line-height: 1.55;
+}
+
 .gallery-list {
   display: grid;
   gap: 28px;

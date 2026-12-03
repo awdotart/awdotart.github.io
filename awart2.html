@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AW Art | An artist's notebook</title>
+  <link rel="stylesheet" href="assets/css/styles-light.css?v=2" />
+  <script src="assets/js/script.js?v=20260220-1" defer></script>
+  <style>
+    .art-story {
+      --paper: #faf6ed;
+      --ink: #2a2520;
+      --rust: #8c3a29;
+      --rule: #d8c4b2;
+      background: linear-gradient(145deg, #efe1d1, var(--paper) 28rem);
+      color: var(--ink);
+    }
+
+    .art-story .topbar { color: var(--text); }
+
+    .story-header,
+    .story-timeline {
+      width: min(100% - 2rem, 68rem);
+      margin-inline: auto;
+    }
+
+    .story-header {
+      padding: clamp(7rem, 12vw, 9rem) 0 clamp(2rem, 6vw, 4rem);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .story-header h1 { font-size: clamp(3.1rem, 9vw, 7.5rem); }
+    .story-header .eyebrow { color: var(--rust); }
+    .story-header > p:not(.eyebrow) { max-width: 50ch; font-size: 1.12rem; }
+
+    .story-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1.4rem;
+      margin-top: 1.5rem;
+    }
+
+    .story-nav a,
+    .story-more {
+      color: var(--rust);
+      text-decoration: underline;
+      text-underline-offset: 0.22em;
+    }
+
+    .story-timeline {
+      display: block;
+      padding: 0 0 3rem;
+    }
+
+    .story-chapter {
+      position: relative;
+      min-width: 0;
+      margin-left: 0.35rem;
+      padding: clamp(2rem, 5vw, 4rem) 0 clamp(2rem, 5vw, 4rem) clamp(1rem, 4vw, 3rem);
+      border-left: 1px solid var(--rule);
+      scroll-margin-top: 7rem;
+    }
+
+    .story-chapter::before {
+      content: "";
+      position: absolute;
+      top: clamp(2.5rem, 5.8vw, 4.6rem);
+      left: -0.35rem;
+      width: 0.65rem;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: var(--rust);
+    }
+
+    .chapter-intro {
+      display: grid;
+      gap: clamp(1rem, 4vw, 3rem);
+      align-items: center;
+    }
+
+    .chapter-copy h2 { font-size: clamp(2.1rem, 5vw, 3.7rem); line-height: 1.05; }
+    .chapter-copy p { max-width: 38ch; font-size: clamp(1rem, 2vw, 1.25rem); }
+    .chapter-intro figure { min-width: 0; margin: 0; }
+
+    .chapter-intro img {
+      display: block;
+      width: 100%;
+      height: clamp(12rem, 38vw, 24rem);
+      padding: 0.75rem;
+      background: #fffaf4;
+      border: 1px solid var(--rule);
+      object-fit: contain;
+    }
+
+    .chapter-intro figcaption {
+      margin-top: 0.4rem;
+      color: var(--rust);
+      font-size: 0.85rem;
+    }
+
+    .chapter-galleries { display: grid; gap: 1rem; margin-top: 1.8rem; }
+    .chapter-galleries .gallery-block { min-width: 0; }
+    .chapter-galleries h3 { margin-bottom: 0.55rem; }
+    .chapter-galleries .carousel { max-width: none; background: #fffaf4; border-color: var(--rule); }
+    .story-more { display: inline-block; margin-top: 1.5rem; }
+
+    @media (min-width: 760px) {
+      .chapter-intro { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); }
+    }
+  </style>
+</head>
+<body class="art-story">
+  <header class="story-header">
+    <nav class="topbar" aria-label="Main navigation">
+      <a class="logo" href="index.html">A. W. R. Jorge</a>
+      <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="beyond-physics.html">Beyond Physics</a>
+        <a class="active" href="awart2.html" aria-current="page">Art</a>
+        <a href="process.html">Art Process</a>
+      </div>
+    </nav>
+    <p class="eyebrow">Adrian Romero</p>
+    <h1>AW Art</h1>
+    <!-- Provisional text: replace with your own introduction. -->
+    <p>I like returning to the same subjects with different materials. A face, a shadow or a patch of color can become a different picture each time.</p>
+    <nav class="story-nav" aria-label="Chapters">
+      <a href="#looking">Learning to look</a>
+      <a href="#color">Finding color</a>
+      <a href="#beyond-canvas">Beyond the canvas</a>
+      <a href="arte.html">View all galleries</a>
+    </nav>
+  </header>
+
+  <main class="story-timeline">
+    <section class="story-chapter" id="looking" aria-labelledby="looking-title">
+      <div class="chapter-intro">
+        <div class="chapter-copy">
+          <h2 id="looking-title">Learning to look</h2>
+          <!-- Provisional text: replace with your own story. -->
+          <p>When I draw a face, I end up looking at the shadows first. A small change around the eyes can change the whole expression.</p>
+        </div>
+        <figure>
+          <img src="images/art/chiaroscuro/bw1.jpg" alt="Featured chiaroscuro artwork" loading="lazy" decoding="async" />
+          <figcaption>Chiaroscuro</figcaption>
+        </figure>
+      </div>
+      <div class="chapter-galleries">
+        <section class="gallery-block gallery-chiaroscuro" aria-labelledby="gallery-portraits">
+          <h3 id="gallery-portraits">Portraits</h3>
+          <div class="carousel" role="region" aria-label="Portraits gallery">
+            <div class="carousel-window">
+              <div class="track">
+                <article class="card" data-year="2021"><img data-src="images/art/portraits/po2.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Portraits 2" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2021"><img data-src="images/art/portraits/po3.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Portraits 3" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2021"><img data-src="images/art/portraits/po9.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Portraits 8" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2021"><img data-src="images/art/portraits/po4.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Portraits 4" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2021"><img data-src="images/art/portraits/po5.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Portraits 5" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2021"><img data-src="images/art/portraits/po6.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Portraits 6" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2021"><img data-src="images/art/portraits/po7.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Portraits 7" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2021"><img data-src="images/art/portraits/po8.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Portraits 8" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2021"><img data-src="images/art/portraits/po1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Portraits 1" loading="lazy" decoding="async" fetchpriority="low" /></article>
+
+              </div>
+            </div>
+            <button class="control prev" type="button" aria-label="Previous slide">&#10094;</button>
+            <button class="control next" type="button" aria-label="Next slide">&#10095;</button>
+            <div class="dots" aria-hidden="true"></div>
+          </div>
+        </section>
+        <section class="gallery-block gallery-chiaroscuro" aria-labelledby="gallery-chiaroscuro">
+          <h3 id="gallery-chiaroscuro">Chiaroscuro</h3>
+          <div class="carousel" role="region" aria-label="Chiaroscuro gallery">
+            <div class="carousel-window">
+              <div class="track">
+                <article class="card" data-year="2021"><img data-src="images/art/chiaroscuro/bw1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Chiaroscuro 1" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2020"><img data-src="images/art/chiaroscuro/bw3.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Chiaroscuro 2" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2025"><img data-src="images/art/chiaroscuro/bw5.jpeg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Chiaroscuro 5" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2025"><img data-src="images/art/chiaroscuro/bw6.jpeg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Chiaroscuro 6" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2019"><img data-src="images/art/chiaroscuro/bw2.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Chiaroscuro 3" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2015"><img data-src="images/art/chiaroscuro/bw4.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Chiaroscuro 4" loading="lazy" decoding="async" fetchpriority="low" /></article>
+              </div>
+            </div>
+            <button class="control prev" type="button" aria-label="Previous slide">&#10094;</button>
+            <button class="control next" type="button" aria-label="Next slide">&#10095;</button>
+            <div class="dots" aria-hidden="true"></div>
+          </div>
+        </section>
+        <section class="gallery-block gallery-chiaroscuro" aria-labelledby="gallery-pen">
+          <h3 id="gallery-pen">Pen</h3>
+          <div class="carousel" role="region" aria-label="Pen gallery">
+            <div class="carousel-window">
+              <div class="track">
+                <article class="card" data-year="2020"><img data-src="images/art/pen/pen2.jpeg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Pen 1" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2020"><img data-src="images/art/pen/pen1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Pen 2" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2026"><img data-src="images/art/pen/pen4.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Pen 3" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2026"><img data-src="images/art/pen/pen3.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Pen 4" loading="lazy" decoding="async" fetchpriority="low" /></article>
+              </div>
+            </div>
+            <button class="control prev" type="button" aria-label="Previous slide">&#10094;</button>
+            <button class="control next" type="button" aria-label="Next slide">&#10095;</button>
+            <div class="dots" aria-hidden="true"></div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="story-chapter" id="color" aria-labelledby="color-title">
+      <div class="chapter-intro">
+        <div class="chapter-copy">
+          <h2 id="color-title">Finding color</h2>
+          <!-- Provisional text: replace with your own story. -->
+          <p>With paint, I like to see how far I can get with just a few colors. Sometimes one mixed shade gives me a reason to rethink the whole picture.</p>
+        </div>
+        <figure>
+          <img src="images/art/acrylic/ac7.jpg" alt="Featured acrylic artwork" loading="lazy" decoding="async" />
+          <figcaption>Acrylic</figcaption>
+        </figure>
+      </div>
+      <div class="chapter-galleries">
+        <section class="gallery-block gallery-chiaroscuro" aria-labelledby="gallery-oil">
+          <h3 id="gallery-oil">Oil</h3>
+          <div class="carousel" role="region" aria-label="Oil gallery">
+            <div class="carousel-window">
+              <div class="track">
+                <article class="card" data-year="2020"><img data-src="images/art/oil/oil3.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Oil 3" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2019"><img data-src="images/art/oil/oil1.jpeg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Oil 1" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2018"><img data-src="images/art/oil/oil2.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Oil 2" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2018"><img data-src="images/art/oil/oil4.jpeg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Oil 2" loading="lazy" decoding="async" fetchpriority="low" /></article>
+
+              </div>
+            </div>
+            <button class="control prev" type="button" aria-label="Previous slide">&#10094;</button>
+            <button class="control next" type="button" aria-label="Next slide">&#10095;</button>
+            <div class="dots" aria-hidden="true"></div>
+          </div>
+        </section>
+        <section class="gallery-block gallery-chiaroscuro" aria-labelledby="gallery-acrylic">
+          <h3 id="gallery-acrylic">Acrylic</h3>
+          <div class="carousel" role="region" aria-label="Acrylic gallery">
+            <div class="carousel-window">
+              <div class="track">
+                <article class="card" data-year="2026"><img data-src="images/art/acrylic/ac7.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Acrylic 5" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2026"><img data-src="images/art/acrylic/ac8.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Acrylic 6" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2026"><img data-src="images/art/acrylic/ac10.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Acrylic 7" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2026"><img data-src="images/art/acrylic/ac6.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Acrylic 4" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2026"><img data-src="images/art/acrylic/ac2b.jpeg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Acrylic 2" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2025"><img data-src="images/art/acrylic/ac1.jpeg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Acrylic 1" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2025"><img data-src="images/art/acrylic/ac5.jpeg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Acrylic 3" loading="lazy" decoding="async" fetchpriority="low" /></article>
+              </div>
+            </div>
+            <button class="control prev" type="button" aria-label="Previous slide">&#10094;</button>
+            <button class="control next" type="button" aria-label="Next slide">&#10095;</button>
+            <div class="dots" aria-hidden="true"></div>
+          </div>
+        </section>
+        <section class="gallery-block gallery-chiaroscuro" aria-labelledby="gallery-pastel">
+          <h3 id="gallery-pastel">Pastel</h3>
+          <div class="carousel" role="region" aria-label="Pastel gallery">
+            <div class="carousel-window">
+              <div class="track">
+                <article class="card" data-year="2020"><img data-src="images/art/pastel/pas1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Pastel 1" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2017"><img data-src="images/art/pastel/pas2.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Pastel 2" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2017"><img data-src="images/art/pastel/pas3.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Pastel 3" loading="lazy" decoding="async" fetchpriority="low" /></article>
+              </div>
+            </div>
+            <button class="control prev" type="button" aria-label="Previous slide">&#10094;</button>
+            <button class="control next" type="button" aria-label="Next slide">&#10095;</button>
+            <div class="dots" aria-hidden="true"></div>
+          </div>
+        </section>
+        <section class="gallery-block gallery-chiaroscuro" aria-labelledby="gallery-abstract">
+          <h3 id="gallery-abstract">Abstract</h3>
+          <div class="carousel" role="region" aria-label="Abstract gallery">
+            <div class="carousel-window">
+              <div class="track">
+                <article class="card" data-year="2020"><img data-src="images/art/abstract/ab4.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Abstract 1" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2020"><img data-src="images/art/abstract/ab2.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Abstract 2" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2020"><img data-src="images/art/abstract/ab3.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Abstract 3" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2020"><img data-src="images/art/abstract/ab1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Abstract 4" loading="lazy" decoding="async" fetchpriority="low" /></article>
+              </div>
+            </div>
+            <button class="control prev" type="button" aria-label="Previous slide">&#10094;</button>
+            <button class="control next" type="button" aria-label="Next slide">&#10095;</button>
+            <div class="dots" aria-hidden="true"></div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="story-chapter" id="beyond-canvas" aria-labelledby="beyond-canvas-title">
+      <div class="chapter-intro">
+        <div class="chapter-copy">
+          <h2 id="beyond-canvas-title">Beyond the canvas</h2>
+          <!-- Provisional text: replace with your own story. -->
+          <p>A line behaves differently on a screen, on skin, and when it is made with light. Changing the medium makes me notice what I usually take for granted.</p>
+        </div>
+        <figure>
+          <img src="images/art/light-art/light1.jpg" alt="Featured light art artwork" loading="lazy" decoding="async" />
+          <figcaption>Light Art</figcaption>
+        </figure>
+      </div>
+      <div class="chapter-galleries">
+        <section class="gallery-block gallery-digital" aria-labelledby="gallery-digital-2d">
+          <h3 id="gallery-digital-2d">Digital 2D</h3>
+          <div class="carousel" role="region" aria-label="Digital 2D gallery">
+            <div class="carousel-window">
+              <div class="track">
+                <article class="card" data-year="2025"><img data-src="images/art/digital/d1.jpg" src="images/art/digital/d1.jpg" alt="Digital 2D 1" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2025"><img data-src="images/art/digital/d2.jpg" src="images/art/digital/d2.jpg" alt="Digital 2D 2" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2024"><img data-src="images/art/digital/d3.jpg" src="images/art/digital/d3.jpg" alt="Digital 2D 3" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2024"><img data-src="images/art/digital/d4.jpg" src="images/art/digital/d4.jpg" alt="Digital 2D 4" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2024"><img data-src="images/art/digital/d5.jpg" src="images/art/digital/d5.jpg" alt="Digital 2D 5" loading="lazy" decoding="async" fetchpriority="low" /></article>
+              </div>
+            </div>
+            <button class="control prev" type="button" aria-label="Previous slide">&#10094;</button>
+            <button class="control next" type="button" aria-label="Next slide">&#10095;</button>
+            <div class="dots" aria-hidden="true"></div>
+          </div>
+        </section>
+        <section class="gallery-block gallery-chiaroscuro" aria-labelledby="gallery-tattoos">
+          <h3 id="gallery-tattoos">Tattoos</h3>
+          <div class="carousel" role="region" aria-label="Tattoos gallery">
+            <div class="carousel-window">
+              <div class="track">
+                <article class="card" data-year="2023"><img data-src="images/art/tattoos/ta3.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Tattoos 1" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2023"><img data-src="images/art/tattoos/ta6.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Tattoos 2" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2023"><img data-src="images/art/tattoos/ta5.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Tattoos 3" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2023"><img data-src="images/art/tattoos/ta1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Tattoos 4" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2023"><img data-src="images/art/tattoos/ta2.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Tattoos 5" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2023"><img data-src="images/art/tattoos/ta4.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Tattoos 6" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2023"><img data-src="images/art/tattoos/ta7.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Tattoos 7" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2023"><img data-src="images/art/tattoos/ta8.png" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Tattoos 8" loading="lazy" decoding="async" fetchpriority="low" /></article>
+              </div>
+            </div>
+            <button class="control prev" type="button" aria-label="Previous slide">&#10094;</button>
+            <button class="control next" type="button" aria-label="Next slide">&#10095;</button>
+            <div class="dots" aria-hidden="true"></div>
+          </div>
+        </section>
+        <section class="gallery-block gallery-anime" aria-labelledby="gallery-anime">
+          <h3 id="gallery-anime">Anime</h3>
+          <div class="carousel" role="region" aria-label="Anime gallery">
+            <div class="carousel-window">
+              <div class="track">
+                <article class="card" data-year="2015"><img data-src="images/art/anime/anime1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Anime 1" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2015"><img data-src="images/art/anime/anime2.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Anime 2" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2016"><img data-src="images/art/anime/anime3.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Anime 3" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2016"><img data-src="images/art/anime/anime4.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Anime 4" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2016"><img data-src="images/art/anime/anime5.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Anime 5" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2016"><img data-src="images/art/anime/anime6.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Anime 6" loading="lazy" decoding="async" fetchpriority="low" /></article>
+              </div>
+            </div>
+            <button class="control prev" type="button" aria-label="Previous slide">&#10094;</button>
+            <button class="control next" type="button" aria-label="Next slide">&#10095;</button>
+            <div class="dots" aria-hidden="true"></div>
+          </div>
+        </section>
+        <section class="gallery-block gallery-light" aria-labelledby="gallery-light-art">
+          <h3 id="gallery-light-art">Light Art</h3>
+          <div class="carousel" role="region" aria-label="Light Art gallery">
+            <div class="carousel-window">
+              <div class="track">
+                <article class="card" data-year="2019"><img data-src="images/art/light-art/light1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Light Art 1" loading="lazy" decoding="async" fetchpriority="low" /></article>
+                <article class="card" data-year="2019"><img data-src="images/art/light-art/light2.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Light Art 2" loading="lazy" decoding="async" fetchpriority="low" /></article>
+              </div>
+            </div>
+            <button class="control prev" type="button" aria-label="Previous slide">&#10094;</button>
+            <button class="control next" type="button" aria-label="Next slide">&#10095;</button>
+            <div class="dots" aria-hidden="true"></div>
+          </div>
+        </section>
+      </div>
+    </section>
+    <a class="story-more" href="process.html">Explore the art process</a>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Adrian Romero &middot; AW Art</p>
+    <p><a class="text-link" href="impressum.html">Impressum</a> &middot; <a class="text-link" href="datenschutz.html">Datenschutz</a></p>
+  </footer>
+</body>
+</html>
