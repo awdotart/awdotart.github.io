@@ -27,9 +27,14 @@ The site is organized into three main pages:
 - `index.html` — Home / science profile
 - `beyond-physics.html` — General/lifestyle sections
 - `arte.html` — Art galleries
-- `styles.css` — Global styles
-- `script.js` — Carousel behavior and interactions
-- Image/PDF assets in the root folder (e.g. `oil1.jpeg`, `x2.png`, `portadaxima.png`, `ximaciencia.pdf`)
+- `process.html` — Art videos and comparisons
+- `assets/css/` — Light theme and original stylesheet
+- `assets/js/` — Carousels and interactions
+- `images/profile/` — Portraits and campus images
+- `images/art/` — Gallery and process images, grouped by technique
+- `images/beyond-physics/` — Cycling, photography, Xima, cocktails, and video thumbnails
+- `documents/` — CV and Scientific Xima PDF
+- `papers/`, `posters/`, `talks/`, `events/`, `videos/` — Publication figures, conference material, and local videos
 
 ## Run Locally
 
