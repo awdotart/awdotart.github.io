@@ -547,7 +547,8 @@ main {
 }
 
 .posters-grid:focus-visible,
-.talks-grid:focus-visible {
+.talks-grid:focus-visible,
+.events-track:focus-visible {
   outline: 2px solid var(--accent-2);
   outline-offset: 4px;
 }
@@ -617,7 +618,8 @@ main {
   color: var(--muted);
 }
 
-.talks-grid {
+.talks-grid,
+.events-track {
   display: flex;
   width: 100%;
   max-width: 100%;
@@ -631,21 +633,25 @@ main {
   scrollbar-width: thin;
 }
 
-.talks-grid::-webkit-scrollbar {
+.talks-grid::-webkit-scrollbar,
+.events-track::-webkit-scrollbar {
   height: 10px;
 }
 
-.talks-grid::-webkit-scrollbar-track {
+.talks-grid::-webkit-scrollbar-track,
+.events-track::-webkit-scrollbar-track {
   background: var(--line);
   border-radius: 999px;
 }
 
-.talks-grid::-webkit-scrollbar-thumb {
+.talks-grid::-webkit-scrollbar-thumb,
+.events-track::-webkit-scrollbar-thumb {
   background: var(--accent);
   border-radius: 999px;
 }
 
-#talks {
+#talks,
+#events {
   overflow: hidden;
 }
 
@@ -677,7 +683,6 @@ main {
   color: var(--muted);
 }
 
-.events-grid,
 .papers-feature-grid {
   display: grid;
   gap: 14px;
@@ -1124,7 +1129,6 @@ footer {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .events-grid,
   .papers-feature-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1185,7 +1189,6 @@ footer {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  .events-grid,
   .papers-feature-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
@@ -1231,7 +1234,6 @@ footer {
     right: 4px;
   }
 
-  .events-grid,
   .education-timeline {
     grid-template-columns: 1fr;
   }
@@ -1692,6 +1694,16 @@ footer {
   text-align: center;
 }
 
+.research-affiliation {
+  margin: 0;
+  color: var(--accent-2);
+  font-weight: 600;
+}
+
+.research-intro {
+  margin-top: 8px;
+}
+
 .research-interests {
   max-width: 720px;
   margin-top: 18px;
@@ -1730,18 +1742,22 @@ footer {
 
 .interest-list {
   margin: 0;
-  padding-left: 18px;
+  padding-left: 0;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  column-gap: 24px;
-  row-gap: 6px;
+  gap: 8px;
+  list-style: none;
   color: var(--muted);
   font-size: 0.88rem;
   line-height: 1.35;
 }
 
-.interest-list li::marker {
-  color: var(--accent-2);
+.interest-list strong,
+.interest-list span {
+  display: block;
+}
+
+.interest-list strong {
+  color: var(--text);
 }
 
 @media (max-width: 760px) {
@@ -1749,9 +1765,6 @@ footer {
     padding: 14px;
   }
 
-  .interest-list {
-    grid-template-columns: 1fr;
-  }
 }
 
 /* Talks carousel overrides */
@@ -1760,12 +1773,15 @@ footer {
   grid-template-columns: none;
 }
 
-.talk-card {
+.events-track .event-card {
   flex: 0 0 clamp(320px, 36vw, 460px);
+  align-content: start;
+  scroll-snap-align: start;
 }
 
 @media (max-width: 760px) {
-  .talk-card {
+  .talk-card,
+  .events-track .event-card {
     flex-basis: min(88%, 360px);
   }
 }

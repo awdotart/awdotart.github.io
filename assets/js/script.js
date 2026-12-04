@@ -258,7 +258,7 @@ function setupCarousel(carousel) {
 document.querySelectorAll('.carousel').forEach(setupCarousel);
 
 function setupScrollCarousel(carousel) {
-  const scrollArea = carousel.querySelector('.talks-grid, .posters-grid');
+  const scrollArea = carousel.querySelector('.talks-grid, .posters-grid, .events-track');
   const prevButton = carousel.querySelector('.scroll-arrow-prev');
   const nextButton = carousel.querySelector('.scroll-arrow-next');
 
@@ -267,7 +267,7 @@ function setupScrollCarousel(carousel) {
   }
 
   function getStep() {
-    const firstCard = scrollArea.querySelector('.talk-card, .poster-card');
+    const firstCard = scrollArea.firstElementChild;
     const styles = getComputedStyle(scrollArea);
     const gap = Number.parseFloat(styles.columnGap || styles.gap || '0') || 0;
     return firstCard ? firstCard.getBoundingClientRect().width + gap : scrollArea.clientWidth * 0.8;
