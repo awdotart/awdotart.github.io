@@ -258,7 +258,7 @@ function setupCarousel(carousel) {
 document.querySelectorAll('.carousel').forEach(setupCarousel);
 
 function setupScrollCarousel(carousel) {
-  const scrollArea = carousel.querySelector('.talks-grid, .posters-grid, .events-track');
+  const scrollArea = carousel.querySelector('.talks-grid, .posters-grid, .events-track, .papers-track');
   const prevButton = carousel.querySelector('.scroll-arrow-prev');
   const nextButton = carousel.querySelector('.scroll-arrow-next');
 

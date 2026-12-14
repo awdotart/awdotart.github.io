@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="450" viewBox="0 0 720 450">
+  <rect width="720" height="450" fill="#edf2f8"/>
+  <g fill="none" stroke="#7193b6" stroke-width="2.5">
+    <path d="M206 106C78 106 78 324 206 324S334 106 206 106Z"/>
+    <path d="M206 71C19 71 19 359 206 359S393 71 206 71Z"/>
+    <path d="M206 136C124 136 124 294 206 294S288 136 206 136Z"/>
+  </g>
+  <circle cx="206" cy="215" r="44" fill="#24486e"/>
+  <path d="M238 190L266 183L289 161L318 162L341 140L370 141L393 119L422 120L445 98L474 99L497 77L526 78L550 56" fill="none" stroke="#ac561d" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M530 62L550 56L545 76" fill="none" stroke="#ac561d" stroke-width="4"/>
+  <g font-family="Segoe UI, sans-serif">
+    <text x="397" y="185" fill="#ac561d" font-size="21">Photon propagation</text>
+    <text x="397" y="230" fill="#182941" font-size="24">Magnetized medium</text>
+    <text x="397" y="259" fill="#4c5d72" font-size="17">Neutron star magnetosphere</text>
+    <text x="397" y="324" fill="#4c5d72" font-size="16">Illustration, not to scale</text>
+  </g>
+</svg>
